@@ -11,6 +11,9 @@
 * Spring Boot
 * Spring Schedular, Batch
 * Spring Transaction & Hibernate Transaction
-* Spring Security
+* Spring Security - Password Hashing
 * Accessing Twitter feeds
-
+* Spring Caching
+* Spring JMX
+* Spring WebFlow
+* Spring Expressions
