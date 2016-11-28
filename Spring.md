@@ -9,5 +9,11 @@
 * Loosely Coupled Software - Classes/Modules not dependent on each other. Changes in one will incur lot of changes in other modules. 
   Example - If you want to own a car - buy it.
 
+## Spring Features
+
 * Spring had the philosophy of making it loosely coupled. Thus, had the concept of Dependency Injection.
+* AOP
+* MVC
+* Security
+* ORM
 
