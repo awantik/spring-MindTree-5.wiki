@@ -36,6 +36,9 @@ This function will be executed after every test case of class
 * Number of objects that get created for this case is same as number of elements in collection
 * The test case will be executed as many number of times collection elements are there
 
+##RunWith
+When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
+
 ###Categorized Test Cases
 
 
