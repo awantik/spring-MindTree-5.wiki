@@ -32,9 +32,11 @@ This function will be executed after every test case of class
 * Test can have two arguments - expected, timeout
 
 ###Parameterized Test Cases
+* It is used to test functions that take arguments
 * You have collections of parameters defined & parameters should be annotated with @Parameters
 * Number of objects that get created for this case is same as number of elements in collection
 * The test case will be executed as many number of times collection elements are there
+* Creates separate objects for each parameters so, information propagation won't happen between test cases.
 
 ##RunWith
 When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
@@ -42,3 +44,4 @@ When a class is annotated with RunWith or extends a class with @RunWith, JUnit w
 ###Categorized Test Cases
 
 
+###SuitTest Cases
