@@ -88,5 +88,8 @@ The Function mapping right for http request can do any of the following
 ###ModelAttribute
 This connects data coming from view to controller.
 Note: Difference between ModelAttribute & commandName - ModelAttribute is for sharing data between view -> controller. And, commandName for controller -> view
-  
-* RequestParam 
+
+###RequestParam 
+For URL created by Http Get Request
+@RequestParam("name") String name, @RequestParam("loc")
+To provide default information - value="name", required=false, defaultValue="World"
