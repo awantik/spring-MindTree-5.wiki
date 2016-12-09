@@ -64,6 +64,16 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
    - Controller returns ModelAndView object to DispatcherServlet
    - DS retrieves view names & uses InternalViewResolver to find view template location.
    
+###Sharing information across controller & DispatcherServlet
+* Create a ModelAndView object, fill view name & model information. Send this to DispatcherServelet. DS find's view path from view name renders model to it & sends the display page to user.
+* DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
+
+###Sharing information across controller & view
+* Controller sends the object to DS that it wants to share with view.
+* View tells controller the object it is interested in using _commandName_ in the form ( .jsp or other template files )
+* If commandName = "s", the key of object from view to DS should also be "s".
+
+
 ##Annotations
 ###Controller
 Any class in controller package wanting to be controller needs to be annotated with @Controller
