@@ -69,7 +69,7 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
 * DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
 
 ###Sharing information across controller & view
-* Controller sends the object to DS that it wants to share with view.
+* Controller sends the object to DS that it wants to share with view. Key of the object should be same as commandName value.
 * View tells controller the object it is interested in using _commandName_ in the form ( .jsp or other template files )
 * If commandName = "s", the key of object from view to DS should also be "s".
 
