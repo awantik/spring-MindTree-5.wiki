@@ -93,3 +93,8 @@ Note: Difference between ModelAttribute & commandName - ModelAttribute is for sh
 For URL created by Http Get Request
 @RequestParam("name") String name, @RequestParam("loc")
 To provide default information - value="name", required=false, defaultValue="World"
+
+###PathVariable
+@RequestMapping("/{name}/{location}")
+public ModelAndView getPage(@PathVariable String name, @PathVariable String location){
+The 'name' & 'location' goes to the function parameter name & location
