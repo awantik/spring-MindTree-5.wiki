@@ -75,12 +75,18 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
 
 
 ##Annotations
+
 ###Controller
 Any class in controller package wanting to be controller needs to be annotated with @Controller
+
 ###RequestMapping
 This provides route information to request URLs. If @RequestMapping("uri") is associated with controller class, then in case of uri match, this class might have function to provide response to request.
 The Function mapping right for http request can do any of the following
   1. Create a ModelAndView object, fill view name & model information. Send this to DispatcherServelet. DS find's view path from view name renders model to it & sends the display page to user.
   2. DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
+
+###ModelAttribute
+This connects data coming from view to controller.
+Note: Difference between ModelAttribute & commandName - ModelAttribute is for sharing data between view -> controller. And, commandName for controller -> view
   
 * RequestParam 
