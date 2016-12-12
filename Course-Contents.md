@@ -19,3 +19,4 @@
 * Spring JMX
 * Spring WebFlow
 * Spring Expressions
+* Spring Exceptions
