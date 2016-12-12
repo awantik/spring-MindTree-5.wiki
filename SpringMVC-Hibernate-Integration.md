@@ -10,6 +10,7 @@ Steps to Create SpringMVC Project
 * This is for database abstraction of an object. To map something to database, create a DAO of it. 
 * Whenever, we save something in DAO. It gets saved into database.
 * DAO abstracts persisting mechanism. 
+* DAO is the owner of sessionfactory.
 
 ###Service Classes
 * Service class dependent on DAO class object.
@@ -21,3 +22,26 @@ Steps to Create SpringMVC Project
 * This is the entry point of user request.
 * Controller functions gets information from models using service classes.
  
+##Configuration
+###web.xml
+* DispatcherServlet
+* Configurational file for dispatcher-servlet
+
+###Config file of Dispatcher Servlet
+* SpringMVC annotation
+* Static Resources
+* InternalViewResolver
+* Package information of controller classes
+* DataSource config -
+   - DataSource is an object/bean which contains all the information of database connection.
+* SessionFactory bean requirement
+   - Authentication - datasource
+   - Table information - Mapped class name
+   - What to access - Hibernate in this case
+
+###Flow
+* Request reaches controller
+* Controller talks to Service classes
+* Services invokes DAO layer
+* DAO talks to hibernate
+* Hibernate talks to database.
