@@ -8,13 +8,14 @@
 * Spring Hibernate-MVC Project _Done_
 * Spring Boot _Done_
 * Spring Schedular, Batch _Done_
+* Spring WebSocket _Done_
+* Spring REST _Done_
+* Accessing Twitter feeds _Done_
 * Logging
 * Spring Validation
-* Spring REST, Interceptor
-* Spring WebSocket
+* Interceptor
 * Spring Transaction & Hibernate Transaction
 * Spring Security - Password Hashing
-* Accessing Twitter feeds
 * Spring Caching
 * Spring JMX
 * Spring WebFlow
