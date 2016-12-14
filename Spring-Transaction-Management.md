@@ -1,5 +1,5 @@
 # Introduction
- * Spring Framework provides an abstraction for transaction management. It's functionalities are
+Spring Framework provides an abstraction for transaction management. It's functionalities are
  * Various transaction API's supported by Spring - Java Transaction APIs, JDBC, Hibernate, Java Data Objects, JPA etc. Tx  programming is same across all.
  * Supports Declarative Tx. Mgmt.It very less pollutes business code.   
  * Simpler API's compared to JTA
