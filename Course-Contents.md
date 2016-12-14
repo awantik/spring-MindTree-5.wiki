@@ -11,13 +11,13 @@
 * Spring WebSocket _Done_
 * Spring REST _Done_
 * Accessing Twitter feeds _Done_
+* Spring Transaction _Done_
 * Logging
-* Spring Validation
-* Interceptor
-* Spring Transaction & Hibernate Transaction
 * Spring Security - Password Hashing
 * Spring Caching
 * Spring JMX
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions
+* Spring Validation
+* Interceptor
