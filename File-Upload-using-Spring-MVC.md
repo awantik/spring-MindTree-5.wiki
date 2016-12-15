@@ -11,3 +11,13 @@
 	<version>2.4</version>
 </dependency>
 
+###Form encap-type
+enctype="multipart/form-data"
+
+###DispatcherServlet configuration for file upload
+* <!-- Needed for file upload -->
+    <bean id="multipartResolver" class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+
+* <!-- setting maximum upload size -->
+	<property name="maxUploadSize" value="100000" />
+	</bean>
