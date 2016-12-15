@@ -15,10 +15,11 @@
 * Logging _Done_
 * Spring Security _Done_
 * ---Additional Topics--
-* Spring Caching
+* Spring Caching _Done_
+* Spring Validation _Done_
 * Spring JMX
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions
-* Spring Validation
+
 * Interceptor
