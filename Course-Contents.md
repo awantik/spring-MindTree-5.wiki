@@ -12,8 +12,8 @@
 * Spring REST _Done_
 * Accessing Twitter feeds _Done_
 * Spring Transaction _Done_
-* Logging
-* Spring Security - Password Hashing
+* Logging _Done_
+* Spring Security _Done_
 * Spring Caching
 * Spring JMX
 * Spring WebFlow
