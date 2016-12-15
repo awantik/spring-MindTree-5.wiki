@@ -39,6 +39,16 @@ Steps to Create SpringMVC Project
    - Table information - Mapped class name
    - What to access - Hibernate in this case
 
+###Bean Creations
+* Create a datasource
+* Create a hibernateSessionFactory which is dependent on datasource & provide all hibernate configuration
+* Create a DAO bean will have dependency on session-factory
+* Create a service bean, this will have dependency on DAO
+* Create a transactionmanager bean, this will have dependency on session-factory.
+
+###Transactional
+* All the actions in a function that is annotated with @Transactional, will be complete or partially completed things will be rolled back.
+
 ###Flow
 * Request reaches controller
 * Controller talks to Service classes
