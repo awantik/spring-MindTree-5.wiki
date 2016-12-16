@@ -1,7 +1,7 @@
 URL for getting started https://spring.io/guides/gs/scheduling-tasks/
 
 @EnableScheduling - This will enable scheduler with the application
-@Component - Class containing scheduled tasks
+@Component - Class containing scheduled tasks, whose bean will be created
 
 
 ###@Scheduled
