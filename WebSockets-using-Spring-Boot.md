@@ -4,6 +4,7 @@
 * Message class - Anything & everything about message
 * Two types of message broker - /topic, /queue - details below
 * Configure end-point, for anybody to reach the server use this end-point
+
 ###Controller
 
 
