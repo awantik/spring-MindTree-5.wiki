@@ -29,6 +29,8 @@ Two common choices of Tx. Mgmt. - Global Tx. & Local Tx.
 # Declarative transaction management
  * Least impact in application code, thus non-invasive.  
  
-    
+##Example Explanation
+* Database details - name more than 5 characters not allowed
+* AppRunner - CommandLineRunner    
 
 
