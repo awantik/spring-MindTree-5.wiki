@@ -1,7 +1,9 @@
 ###Message Broker
-* The entity in the websocket server, that receives message from client & decides what to do. 
+* Annotate messagebroker class with @EnableWebSocketMessageBroker
+* The entity in the websocket server, that receives message from client & decides where to forward & what to do. 
 * Message class - Anything & everything about message
-
+* Two types of message broker - /topic, /queue - details below
+* Configure end-point, for anybody to reach the server use this end-point
 ###Controller
 
 
