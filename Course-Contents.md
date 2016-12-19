@@ -17,6 +17,7 @@
 * ---Additional Topics--
 * Spring Caching _Done_
 * Spring Validation _Done_
+* Spring Security Password in Database
 * Spring JMX
 * Spring WebFlow
 * Spring Expressions
