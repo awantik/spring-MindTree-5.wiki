@@ -55,3 +55,8 @@
 * If you are trying to access pages which have permissions, you will be prompted login page
 * Login Page will be prompted because of fromLogin
 * Logout will be invokes by calling /logout
+
+###Code Details for adding Security
+* Extend class WebSecurityConfigurerAdapter & override - configure & configureGlobal
+* configureGlobal - we mention authentication & authorization information
+* configure - urls & the roles which have permissions to access the urls
