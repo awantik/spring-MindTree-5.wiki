@@ -17,7 +17,7 @@
 * ---Additional Topics--
 * Spring Caching _Done_
 * Spring JPA _Done_
-* Spring JMX
+* Spring JMX _Done_
 * Spring Validation - Multi param checks
 * Spring Security Password in Database
 * Interceptor
