@@ -16,7 +16,7 @@
 * Spring Security _Done_
 * ---Additional Topics--
 * Spring Caching _Done_
-* Spring Validation _Done_
+* Spring Validation - Multi param checks
 * Spring Security Password in Database
 * Spring JMX
 * Spring WebFlow
