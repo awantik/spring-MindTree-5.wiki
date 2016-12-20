@@ -16,11 +16,11 @@
 * Spring Security _Done_
 * ---Additional Topics--
 * Spring Caching _Done_
+* Spring JPA _Done_
+* Spring JMX
 * Spring Validation - Multi param checks
 * Spring Security Password in Database
-* Spring JMX
+* Interceptor
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions
-
-* Interceptor
