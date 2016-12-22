@@ -18,8 +18,8 @@
 * Spring Caching _Done_
 * Spring JPA _Done_
 * Spring JMS _Done_
-* Spring Validation - Multi param checks
-* Spring Security Password in Database
+* Spring Validation _Done_
+* Spring Security Password in Database _Done_
 * Interceptor
 * Spring WebFlow
 * Spring Expressions
