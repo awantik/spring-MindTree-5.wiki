@@ -7,3 +7,7 @@
 6. Storange in Database.
 7. Write Test cases using JUnit
 8. For Bonus Point: Show live tweets on each topic next to it. Save those tweets in db. Make it explicit that you have added bonus point code
+
+
+###Complete Projects
+https://skillspeed.wistia.com/projects/4pqp1r1bef
