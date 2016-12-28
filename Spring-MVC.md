@@ -66,7 +66,7 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
    
 ###Sharing information across controller & DispatcherServlet
 * Create a ModelAndView object, fill view name & model information. Send this to DispatcherServelet. DS find's view path from view name renders model to it & sends the display page to user.
-* DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
+* DS shares an object with controller, controller fills up the information there. DS can call function with Model/ModelMap object, in the response creation function these objects can be filled up. And, return only view name to DS.
 
 ###Sharing information across controller & view
 * Controller sends the object to DS that it wants to share with view. Key of the object should be same as commandName value.
