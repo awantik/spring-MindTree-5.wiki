@@ -98,3 +98,9 @@ To provide default information - value="name", required=false, defaultValue="Wor
 @RequestMapping("/{name}/{location}")
 public ModelAndView getPage(@PathVariable String name, @PathVariable String location){
 The 'name' & 'location' goes to the function parameter name & location
+
+###ModelAndView
+An object of ModelAndView that is created in controller & populated with view-name, model-name & model. This is returned to the caller of controller functions .i.e dispatcher-servlet (DS). DS uses view-name & finds view-path/template. The model-name is passed to view-template. View-template fetches the model data from model-name using expressions.
+
+###Model and ModelMap
+A model or modelMap object reference is passed down from Dispatcher Servlet to controller. Controller adds model-name & model-data to model/modelMap objects. Since, the reference was passed from DS, this information is directly available to DS. And, only view-name is returned in this case to DS. So, similar to ModelAndView both model & view is available to DS.   
