@@ -5,8 +5,13 @@
 * Two types of message broker - /topic, /queue - details below
 * Configure end-point, for anybody to reach the server use this end-point
 
-###Controller
+Things done by Messagebroker
+* Create Tunnel End Point ( Any client that wants to connect to server uses this end-point to connect )
+* Configure the message broker - topic or queue
+* Configure destination prefix
 
+###Controller
+MessageBroker sends request to controller functions after consuming the prefix.
 
 ###Configuration 
 * Annotated with @Configuration & @EnableWebSocketMessageBroker
@@ -34,7 +39,7 @@ For Controller
 * When client does a connect, use end-point started by server
 * Client needs to tell the server which group it wants to subscribe
 * Client sends message at "/app/hello". "/app" is consumed by messagebroker & "/hello" is consumed by controller
-* Client on receiving the message parses & show the message
+* Client on receiving the message parses & show the message using the registered function
 
 
 ###connect() at app.js
